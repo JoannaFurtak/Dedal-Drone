@@ -3,12 +3,23 @@ The project's goal was to achieve telemetry without buying additional equipment.
 Components:
 * Express LRS RP4TD Nano Receiver with 3.6.4 firmware version
 * RadioMaster Boxer 2.4 GHz RC controller 3.6.4 firmware version
+How it works:
+Radiomaster Boxer sends commands via MAVLink protocol. The Express LRS RP4TD Nano Receiver receives its data. The otput power is 100mW. MAVLINK is bi-directional protocol. The receiver is transmitting data to the additional Express LRS receiver, named Backpack. It has its own WIFI which transmits telemetry via WIFI to connected laptop. The data is now visible in Mission Planner. 
 
 # Setup
 First thing we had to do was to update the firmware on both devices. For that we used ExpressLRS Configurator. 
 ### 1. RadioMaster Boxer firmware update
+In Express LRS Configurator we generated a file which t
 ### 2. Express LRS Receiver firmware update
-### 3. 
+In Express LRS Configurator we generated a firmware.bin file. Then we connected to the ExpressLRS RX network and flashed the firmware into the RP4TD Nano Receiver. 
+
+After all that we needed to bind the devices. Binding enables seeing the devices by their own. 
+
+
+- binding
+- backpack enabling
+- 
+
 
 
 # Sources:
